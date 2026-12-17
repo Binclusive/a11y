@@ -124,7 +124,7 @@ runs:
   # `git log` on this line is the complete history of what customers have executed.
   #
   # `action-validate.yml` proves this digest resolves anonymously and is the `binclusive ci` image.
-  image: "docker://ghcr.io/binclusive/binclusive@sha256:9aba1ccee86f7720ea0b6cfe7c46a4e3be807e65d9b7eacf7db4a1abb10dcaeb"
+  image: "docker://ghcr.io/binclusive/binclusive@sha256:64b150b8b58c5ee4525d7c0c18452e6c3dc0ababe443ffdbf7c429ed63d1e6b4"
   env:
     # Scope + gate. THE ENTRYPOINT NO LONGER MARSHALS ANYTHING (monorepo#4948): it runs a fixed
     # `ci --github-action-inputs --format sarif`, and the CLI derives each input's env name from
